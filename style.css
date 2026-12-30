@@ -1,0 +1,75 @@
+:root{color-scheme:light;--plum:#35163f;--sea:#4b2252;--coral:#ff6442;--peach:#ffd3a3;--ice:#c9eef8;--deep:#08364a;--paper:#fff8f1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--plum);font:500 17px/1.55 Fredoka,"Trebuchet MS",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.05;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(46px,8vw,92px)}
+h2{font-size:clamp(32px,4.4vw,50px)}
+h3{font-size:23px;margin-bottom:.25em}
+p{margin:0 0 1em;max-width:60ch}
+a{color:inherit;text-underline-offset:3px}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1160px;margin:auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(48px,7vw,96px)}
+.button{display:inline-block;background:var(--plum);color:#fff;text-decoration:none;font-weight:600;padding:13px 24px;border-radius:16px;box-shadow:0 5px 0 #1d0a24}
+.button:hover{background:#4b2458}
+.status{display:inline-block;background:var(--coral);color:#2b0a02;font-weight:600;font-size:15px;padding:4px 12px;border-radius:10px;margin:0 0 14px}
+
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-block:14px}
+.logo{font-size:23px;font-weight:600;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+nav a,footer a{text-decoration:none;padding-block:10px}
+nav a:hover,footer a:hover{text-decoration:underline}
+
+/* Landing page: sunset */
+.sunset{position:relative;background:linear-gradient(#ff8f63,#ffb783 50%,var(--peach) 80%);overflow:clip}
+.sunset .wrap.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:end;gap:24px;min-height:min(640px,82vh)}
+.hero-text{position:relative;z-index:1;align-self:center;padding-bottom:130px}
+.hero-text p{font-size:21px;max-width:30ch}
+.hero-text .status{font-size:15px}
+.sunset h1{font-size:clamp(32px,4.2vw,52px);line-height:1.12}
+.scene,.art{overflow:visible}
+.scene{width:100%;max-width:540px;justify-self:end}
+
+/* Products */
+.product{display:grid;grid-template-columns:1.1fr 1fr;border-radius:32px;overflow:hidden;background:linear-gradient(#a6e2f1,var(--ice));color:var(--deep);margin-top:28px;text-decoration:none}
+.product .words{position:relative;z-index:1;padding:clamp(26px,4vw,54px);padding-bottom:128px;align-self:center}
+.product .art{align-self:end}
+.product .button,.icy .button{background:var(--deep);box-shadow:0 5px 0 #031c27}
+.product:hover .button{background:#0a6f8d}
+.next{margin-top:26px;font-size:19px}
+
+/* Merch */
+.merch{background:var(--coral);color:#2b0a02}
+.merch .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:32px}
+.merch svg{width:100%;max-width:430px;justify-self:center}
+
+/* Slippy Penguin page */
+.icy{background:linear-gradient(#a6e2f1,#dff6fb calc(100% - 156px),#fff calc(100% - 156px),#fff calc(100% - 82px),#6fbdd5 calc(100% - 82px),#6fbdd5 calc(100% - 58px),#0a6f8d calc(100% - 58px));color:var(--deep)}
+.icy .hero{display:grid;grid-template-columns:1.15fr 1fr;align-items:end;gap:20px;min-height:min(600px,80vh)}
+.icy .hero svg{width:100%;max-width:430px;justify-self:end;margin-bottom:86px}
+.icy .hero-text{padding-bottom:176px}
+.water{background:#0a6f8d;color:#fff}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:28px 0 0;padding:0;list-style:none}
+.shots img{width:100%;height:auto;border-radius:20px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0 0 48px}
+.facts b{display:block;font-size:clamp(52px,8vw,92px);line-height:1;color:#0a6f8d}
+.how{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 48px}
+
+footer{background:#2c1033;color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 28px;padding-block:26px}
+footer nav a{color:#fff}
+
+@media(max-width:760px){
+  .sunset .wrap.hero,.icy .hero,.product,.merch .wrap,.how{grid-template-columns:1fr}
+  .hero-text,.icy .hero-text{padding:26px 0 0}
+  .scene,.icy .hero svg{justify-self:center;max-width:350px}
+  .sunset .wrap.hero,.icy .hero{min-height:0}
+  .icy .hero svg{max-width:270px;margin-bottom:86px}
+  .product .words{padding-bottom:0}
+  .sunset h1{font-size:min(9vw,56px)}
+  .shots{grid-template-columns:1fr 1fr;gap:12px}
+}
+@media(max-width:480px){.facts{gap:10px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

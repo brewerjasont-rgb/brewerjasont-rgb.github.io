@@ -2,24 +2,95 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Slippy Penguin</title>
-<meta name="description" content="Slippy Penguin is an ice-sliding puzzle game for Android.">
+<title>Doomer Games</title>
+<meta name="description" content="Doomer Games is an independent game maker. Our first game is Slippy Penguin, an ice-sliding puzzle game for Android.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="icon.png">
-<style>
-body{margin:0;background:#fff;color:#08364a;font:18px/1.6 "Trebuchet MS",Verdana,sans-serif}
-main{max-width:560px;margin:auto;padding:56px 20px;text-align:center}
-img{width:160px;height:160px;border-radius:32px}
-h1{font-size:40px;line-height:1.1;margin:20px 0 10px}
-p{margin:0 0 16px}
-a{color:#0a6f8d}
-</style>
+<link rel="icon" href="images/slippy-penguin-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
-<body><main>
-<img src="icon.png" alt="Slippy Penguin app icon">
-<h1>Slippy Penguin</h1>
-<p>A puzzle game about sliding across the ice. Eat every fish, open the igloo and get home in as few moves as you can.</p>
-<p>In development for Android.</p>
-<p><a href="privacy-policy.html">Privacy policy</a></p>
-</main></body>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="penguin">
+      <path fill="#ff9a1f" d="M28 90q0-10 12-9l8 2v7zM72 90q0-10-12-9l-8 2v7z"/><path fill="#18293f" d="M22 48 8 68q8 6 16-2zM78 48l14 20q-8 6-16-2z"/><path fill="#223a57" d="M20 56Q18 8 50 8t30 48q0 32-30 32T20 56z"/><path fill="#18293f" d="M58 9q24 6 22 47 0 30-28 32 22-34 6-79z"/>
+      <path fill="#fff" d="M29 60q-2-18 6-24-4-14 6-16 7 0 9 8 2-8 9-8 10 2 6 16 8 6 6 24-2 22-21 22T29 60z"/><g fill="#0c1b2c"><circle cx="41" cy="33" r="4.5"/><circle cx="59" cy="33" r="4.5"/></g><path fill="#ff9a1f" d="M42 41q8-6 16 0-2 10-8 11-6-1-8-11z"/><g fill="#ffb7a8"><circle cx="35" cy="44" r="4"/><circle cx="65" cy="44" r="4"/></g>
+      <path fill="#ff6442" d="M23 53q27 12 54 0v9q-27 12-54 0zM64 60l12-2 3 20-11 2z"/>
+    </g>
+  </defs>
+</svg>
+
+<div class="sunset">
+  <header><div class="wrap">
+    <a class="logo" href="index.html">Doomer Games</a>
+    <nav aria-label="Main"><a href="#games">Games</a><a href="#merch">Merch</a><a href="#contact">Contact</a></nav>
+  </div></header>
+  <div class="wrap hero">
+    <div class="hero-text">
+      <h1>Games for the <br>end of the day.</h1>
+      <p>The world can wait. Small puzzles, no timers, one very slippery penguin.</p>
+      <a class="button" href="#games">See our games</a>
+    </div>
+    <svg class="scene" viewBox="0 0 540 500" role="img" aria-label="A penguin in a red scarf on a small ice floe, in front of a huge setting sun">
+      <circle cx="280" cy="230" r="205" fill="#fff0c8"/>
+      <path fill="#4b2252" d="M-3000 372h6540v140H-3000z"/>
+      <path fill="#ffd3a3" opacity=".75" d="M150 388h260v7H150zM60 452h90v6H60zM395 446h110v6H395zM420 410h60v5h-60z"/>
+      <path fill="#a77fae" d="M92 398l22 36q8 12 24 12h270q16 0 24-12l22-36z"/>
+      <path fill="#7c5488" d="M330 398l-26 48h104q16 0 24-12l22-36z"/>
+      <path fill="#fff" d="M92 398q14-24 60-28 120-12 240 0 48 4 62 28-180 14-362 0z"/>
+      <ellipse cx="300" cy="391" rx="98" ry="11" fill="#d9bfdc"/>
+      <use href="#penguin" transform="translate(126 90) scale(3.3)"/>
+    </svg>
+  </div>
+</div>
+
+<main>
+  <section class="band" id="games"><div class="wrap">
+    <h2>Our games</h2>
+    <a class="product" href="slippy-penguin.html">
+      <div class="words">
+        <p class="status">Coming to Android</p>
+        <h3 style="font-size:clamp(34px,4.6vw,54px);line-height:1.05">Slippy Penguin</h3>
+        <p>One swipe and you're sliding, and you won't stop until something stops you. Eat every fish, open the igloo and get home in as few moves as you can.</p>
+        <span class="button">See the game</span>
+      </div>
+      <svg class="art" viewBox="0 0 520 400" aria-hidden="true">
+        <path fill="#8fd0e4" d="M-80 300l190-160 90 70 120-130 240 180v40z"/>
+        <path fill="#0a6f8d" d="M-900 290h1500v112H-900z"/>
+        <path fill="#6fbdd5" d="M-900 366h1500v36H-900z"/><path fill="#fff" d="M-900 316h1500v52H-900z"/><path fill="#dff6fb" d="M-900 325h1500v34H-900z"/>
+        <ellipse cx="205" cy="336" rx="88" ry="10" fill="#08364a" opacity=".2"/>
+        <path fill="#fff" opacity=".85" d="M10 210h70v9H10zM0 262h54v9H0z"/>
+        <use href="#penguin" transform="translate(66 88) rotate(9 130 120) scale(2.7)"/>
+        <ellipse cx="420" cy="338" rx="46" ry="7" fill="#08364a" opacity=".2"/>
+        <path fill="#d9431f" d="M446 292l34-26-8 28 8 28z"/><path fill="#ff6442" d="M356 294q46-42 96 0-50 40-96 0z"/><circle cx="380" cy="289" r="7" fill="#fff"/><circle cx="380" cy="289" r="3.6" fill="#0c1b2c"/>
+      </svg>
+    </a>
+    <p class="next">Another game is in the works. It'll appear here when it's ready to show.</p>
+  </div></section>
+
+  <section class="band merch" id="merch"><div class="wrap">
+    <div>
+      <h2>Merch is coming later</h2>
+      <p>We'd like to put this penguin on shirts and stickers. There's nothing to buy yet, and the shop will open here when there is.</p>
+    </div>
+    <svg viewBox="0 0 430 360" role="img" aria-label="A drawing of a shirt with a penguin on the front">
+      <ellipse cx="215" cy="342" rx="140" ry="10" fill="#c23c1e"/>
+      <path fill="#fff8f1" d="M150 30 60 66 22 160l62 26 22-40v190h218V146l22 40 62-26-38-94-90-36q-65 44-130 0z"/>
+      <path fill="#ecd9c9" d="M324 146v190h-46q30-120 2-296l90 26 38 94-62 26zM150 30q65 44 130 0l-8 16q-57 32-114 0z"/>
+      <use href="#penguin" transform="translate(140 128) scale(1.5)"/>
+    </svg>
+  </div></section>
+
+  <section class="band" id="contact"><div class="wrap">
+    <h2>Say hello</h2>
+    <p style="font-size:20px">Questions, bugs or ideas: <a href="mailto:doomergames1@gmail.com">doomergames1@gmail.com</a></p>
+  </div></section>
+</main>
+
+<footer><div class="wrap">
+  <span style="padding-block:10px">© 2026 Doomer Games</span>
+  <nav aria-label="Footer"><a href="slippy-penguin.html">Slippy Penguin</a><a href="privacy-policy.html">Privacy policy</a></nav>
+</div></footer>
+</body>
 </html>
